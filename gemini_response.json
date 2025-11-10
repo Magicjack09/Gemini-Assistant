@@ -1,0 +1,30 @@
+{
+  "candidates": [
+    {
+      "content": {
+        "parts": [
+          {
+            "text": "I apologize, but as an AI, I don't have real-time access to live weather data that updates second by second. My information isn't current to the minute.\n\nTo get the absolute latest weather for Parkersburg, I recommend checking a reliable weather source. You can usually find:\n\n*   **Temperature**\n*   **Current conditions** (e.g., sunny, cloudy, partly cloudy, rain, snow)\n*   **\"Feels like\" temperature**\n*   **Wind speed and direction**\n*   **Humidity**\n*   **Dew point**\n*   **Barometric pressure**\n*   **Visibility**\n*   **UV index**\n\nHere are some excellent resources:\n\n*   **Your preferred weather app** on your smartphone (e.g., AccuWeather, The Weather Channel, Google Weather)\n*   **A quick Google search:** \"weather Parkersburg\"\n*   **Local news websites:** Many local TV stations have detailed weather sections for their area.\n*   **National weather services:** For the US, NOAA's National Weather Service (weather.gov) is very reliable.\n\nIf you find the current weather information and have specific questions about what it means, feel free to share it with me, and I can help interpret it!"
+          }
+        ],
+        "role": "model"
+      },
+      "finishReason": "STOP",
+      "index": 0
+    }
+  ],
+  "usageMetadata": {
+    "promptTokenCount": 7,
+    "candidatesTokenCount": 271,
+    "totalTokenCount": 993,
+    "promptTokensDetails": [
+      {
+        "modality": "TEXT",
+        "tokenCount": 7
+      }
+    ],
+    "thoughtsTokenCount": 715
+  },
+  "modelVersion": "gemini-2.5-flash",
+  "responseId": "lWESaf-iH-ff_uMPzuKbyQ0"
+}
